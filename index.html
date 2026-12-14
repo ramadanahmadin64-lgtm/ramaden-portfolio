@@ -1,1 +1,338 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ramaden - Creative Web Developer and Designer.">
+  <title>RAMADEN.DEV | Web Developer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #07111f;
+      --card: #101e30;
+      --cyan: #00e5ff;
+      --white: #f5faff;
+      --muted: #a5b5c8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      background: rgba(7,17,31,.95);
+      z-index: 10;
+      border-bottom: 1px solid #203047;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: var(--cyan);
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: var(--white);
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: var(--cyan);
+    }
+
+    .hero {
+      min-height: 90vh;
+      padding: 70px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .hero-text h3 {
+      color: var(--cyan);
+      font-size: 22px;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .hero-text h1 span {
+      color: var(--cyan);
+    }
+
+    .hero-text p {
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 25px;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--cyan);
+      color: #07111f;
+      padding: 13px 25px;
+      border-radius: 7px;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 20px #00e5ff66;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 260px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: min(100%, 370px);
+      height: 370px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid var(--cyan);
+      box-shadow: 0 0 40px #00e5ff33;
+    }
+
+    section {
+      padding: 85px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    .section-title span {
+      color: var(--cyan);
+    }
+
+    .about {
+      background: #0b192a;
+      text-align: center;
+    }
+
+    .about p {
+      color: var(--muted);
+      max-width: 750px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .skills-grid, .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .skill, .project {
+      background: var(--card);
+      border: 1px solid #203047;
+      padding: 28px;
+      border-radius: 12px;
+      transition: .3s;
+    }
+
+    .skill:hover, .project:hover {
+      transform: translateY(-7px);
+      border-color: var(--cyan);
+    }
+
+    .skill h3, .project h3 {
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+
+    .skill p, .project p {
+      color: var(--muted);
+    }
+
+    .project a {
+      color: var(--cyan);
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #0b192a;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: var(--muted);
+      border-top: 1px solid #203047;
+    }
+
+    @media(max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        text-align: center;
+      }
+
+      .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#home" class="logo">RAMADEN.DEV</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h3>Hello, I'm Ramaden</h3>
+        <h1>Creative <span>Web Developer</span></h1>
+        <p>
+          I create modern, beautiful and responsive websites.
+          Welcome to my personal portfolio.
+        </p>
+        <a class="btn" href="#projects">Explore My Work</a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700"
+          alt="Creative technology workspace">
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p>
+        I'm Ramaden, a passionate aspiring web developer who loves
+        technology, creativity and building digital experiences.
+        My goal is to create websites that look amazing and work
+        perfectly on every device.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>HTML</h3>
+          <p>Building clean and structured web pages.</p>
+        </div>
+        <div class="skill">
+          <h3>CSS</h3>
+          <p>Designing beautiful and responsive layouts.</p>
+        </div>
+        <div class="skill">
+          <h3>JavaScript</h3>
+          <p>Adding interactive features to websites.</p>
+        </div>
+        <div class="skill">
+          <h3>Web Design</h3>
+          <p>Creating modern and user-friendly experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <div class="project">
+          <h3>Personal Portfolio</h3>
+          <p>A professional website introducing my work and skills.</p>
+          <a href="#home">View Portfolio →</a>
+        </div>
+        <div class="project">
+          <h3>Landing Page</h3>
+          <p>A modern landing page design for a digital business.</p>
+          <a href="#contact">Contact Me →</a>
+        </div>
+        <div class="project">
+          <h3>Web Experiments</h3>
+          <p>Creative ideas and experiments with web technologies.</p>
+          <a href="#contact">Contact Me →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <p>Have a project or an idea? Let's work together!</p>
+      <a class="btn" href="mailto:your-email@example.com">
+        Send Me an Email
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 RAMADEN.DEV | Designed with passion.</p>
+  </footer>
+
+</body>
+</html>
+
